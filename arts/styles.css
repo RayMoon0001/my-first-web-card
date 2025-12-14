@@ -1,0 +1,77 @@
+body {
+    background-color: #ffffff;
+}
+.card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+    font-family: 'The Harison';
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.add-to-cart {
+    width: 100%;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: #333(211 33% 45%);
+    transform: translateY(-2px);
+}
+
+.price {
+    font-size: 1.25rem;
+    margin-top: 10px;
+}
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.welcome-block {
+    background-image: url('fut.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+.bb {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100vw;
+    height: 100vh;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.greeting {
+    font-size: 3em;
+    font-family: 'The Harison';
+}
+
+.description {
+    font-size: 1.5em;
+}
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background: #333;
+    color: #fff;
+}
